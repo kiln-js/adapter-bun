@@ -1,24 +1,34 @@
 {
-  "name": "@kiln-js/adapter-bun",
-  "version": "0.4.3",
-  "description": "Bun production server for the Kiln framework",
-  "license": "MIT",
-  "type": "module",
-  "exports": {
-    ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js"
-    }
-  },
-  "repository": "github:kiln-js/adapter-bun",
-  "homepage": "https://kiln-js.vercel.app",
-  "files": ["dist"],
-  "engines": { "node": ">=18" },
-  "scripts": {
-    "build": "node ../../scripts/build.mjs adapter-bun",
-    "typecheck": "tsc -p tsconfig.json --noEmit"
-  },
-  "devDependencies": {
-    "@types/node": "^22.0.0"
-  }
+    "name":  "@kiln-js/adapter-bun",
+    "version":  "0.4.3",
+    "description":  "Bun production server for the Kiln framework",
+    "license":  "MIT",
+    "type":  "module",
+    "exports":  {
+                    ".":  {
+                              "types":  "./dist/index.d.ts",
+                              "import":  "./dist/index.js"
+                          }
+                },
+    "files":  [
+                  "dist"
+              ],
+    "engines":  {
+                    "node":  "\u003e=18"
+                },
+    "scripts":  {
+                    "build":  "node ../../scripts/build.mjs adapter-bun",
+                    "typecheck":  "tsc -p tsconfig.json --noEmit"
+                },
+    "devDependencies":  {
+                            "@types/node":  "^22.0.0"
+                        },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/kiln-js/adapter-bun.git"
+                   },
+    "homepage":  "https://github.com/kiln-js/adapter-bun#readme",
+    "bugs":  {
+                 "url":  "https://github.com/kiln-js/adapter-bun/issues"
+             }
 }
